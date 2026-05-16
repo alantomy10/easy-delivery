@@ -1,0 +1,8 @@
+Testing http://localhost:8000/api/agents
+Status: 200
+Body: [{"agent_id":3,"user_id":4,"name":"Alan Tomy","phone":"9778516051","zone_id":2,"status":"active","current_lat":10.061283576737775,"current_lng":76.65860882601739,"profile_image":null,"created_at":"2026-03-10 14:49:03","is_online":0},{"agent_id":8,"user_id":9,"name":"kashi","phone":"9785463125","zone_id":2,"status":"active","current_lat":0.0,"current_lng":0.0,"profile_image":null,"created_at":"2026-03-12 08:20:46","is_online":0}]
+--------------------------------------------------
+Testing http://localhost:8000/api/agents/pending-approval
+Status: 200
+Body: [{"agent_id":8,"user_id":9,"name":"kashi","phone":"9785463125","zone_id":2,"status":"active","current_lat":0.0,"current_lng":0.0,"profile_image":null,"created_at":"2026-03-12 08:20:46","is_online":0,"email":"kashinathraju208@gmail.com","address":null,"gender":null,"license_image_url":null,"is_approved":0},{"agent_id":3,"user_id":4,"name":"Alan Tomy","phone":"9778516051","zone_id":2,"status":"active","current_lat":10.061283576737775,"current_lng":76.65860882601739,"profile_image":null,"created_at
+--------------------------------------------------

@@ -1,0 +1,2 @@
+HTTPError: 401
+Body: {"detail":"Invalid email or password"}

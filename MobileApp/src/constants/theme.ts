@@ -1,0 +1,62 @@
+export const COLORS = {
+  primary: '#ff6e00',
+  primaryLight: 'rgba(255, 110, 0, 0.1)',
+  primaryDark: '#e06200',
+  secondary: '#1a2b4b',
+  backgroundLight: '#f8f7f5',
+  backgroundDark: '#23180f',
+  deepBlue: '#0f172a',
+  white: '#ffffff',
+  black: '#000000',
+  slate50: '#f8fafc',
+  slate100: '#f1f5f9',
+  slate200: '#e2e8f0',
+  slate300: '#cbd5e1',
+  slate400: '#94a3b8',
+  slate500: '#64748b',
+  slate600: '#475569',
+  slate700: '#334155',
+  slate800: '#1e293b',
+  slate900: '#0f172a',
+  green500: '#22c55e',
+  green600: '#16a34a',
+  greenLight: 'rgba(34, 197, 94, 0.1)',
+  amber500: '#f59e0b',
+  amber600: '#d97706',
+  amberLight: 'rgba(245, 158, 11, 0.1)',
+  red500: '#ef4444',
+  redLight: 'rgba(239, 68, 68, 0.1)',
+  blue500: '#3b82f6',
+  blueLight: 'rgba(59, 130, 246, 0.1)',
+};
+
+export const FONTS = {
+  regular: { fontSize: 14, fontWeight: '400' as const },
+  medium: { fontSize: 14, fontWeight: '500' as const },
+  semibold: { fontSize: 14, fontWeight: '600' as const },
+  bold: { fontSize: 14, fontWeight: '700' as const },
+};
+
+export const SHADOWS = {
+  small: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 2,
+    elevation: 1,
+  },
+  medium: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+    elevation: 3,
+  },
+  large: {
+    shadowColor: COLORS.primary,
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.2,
+    shadowRadius: 8,
+    elevation: 5,
+  },
+};

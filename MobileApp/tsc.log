@@ -1,0 +1,48 @@
+src/screens/agent/AgentDashboardScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentDashboardScreen.tsx(5,25): error TS2307: Cannot find module '../store/authStore' or its corresponding type declarations.
+src/screens/agent/AgentDashboardScreen.tsx(6,46): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/agent/AgentDashboardScreen.tsx(7,56): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/agent/AgentDeliveryCompleteScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentOrderDetailsScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentOrderDetailsScreen.tsx(5,39): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/agent/AgentOrderDetailsScreen.tsx(6,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/agent/AgentOrderDetailsScreen.tsx(77,37): error TS7006: Parameter 'item' implicitly has an 'any' type.
+src/screens/agent/AgentOrderDetailsScreen.tsx(77,43): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/screens/agent/AgentOrdersScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentOrdersScreen.tsx(5,25): error TS2307: Cannot find module '../store/authStore' or its corresponding type declarations.
+src/screens/agent/AgentOrdersScreen.tsx(6,27): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/agent/AgentOrdersScreen.tsx(7,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/agent/AgentProfileScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentProfileScreen.tsx(5,25): error TS2307: Cannot find module '../store/authStore' or its corresponding type declarations.
+src/screens/agent/AgentProfileScreen.tsx(6,45): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/agent/AgentProfileScreen.tsx(7,39): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/agent/AgentRouteScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/agent/AgentRouteScreen.tsx(5,25): error TS2307: Cannot find module '../store/authStore' or its corresponding type declarations.
+src/screens/agent/AgentRouteScreen.tsx(6,31): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/agent/AgentRouteScreen.tsx(7,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/agent/AgentRouteScreen.tsx(19,39): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/screens/agent/AgentRouteScreen.tsx(74,34): error TS7006: Parameter 'stop' implicitly has an 'any' type.
+src/screens/agent/AgentRouteScreen.tsx(74,40): error TS7006: Parameter 'i' implicitly has an 'any' type.
+src/screens/manager/ManagerAddAgentScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerAddAgentScreen.tsx(5,39): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerAddAgentScreen.tsx(6,22): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerAgentsScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerAgentsScreen.tsx(5,27): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerAgentsScreen.tsx(6,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerCreateOrderScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerCreateOrderScreen.tsx(5,29): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerDashboardScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerDashboardScreen.tsx(5,37): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerDashboardScreen.tsx(6,51): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerLiveTrackingScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerLiveTrackingScreen.tsx(5,27): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerLiveTrackingScreen.tsx(6,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerOrdersScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerOrdersScreen.tsx(5,27): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerOrdersScreen.tsx(6,23): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerRoutePlannerScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerRoutePlannerScreen.tsx(5,53): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerRoutePlannerScreen.tsx(6,30): error TS2307: Cannot find module '../types' or its corresponding type declarations.
+src/screens/manager/ManagerZonesScreen.tsx(4,33): error TS2307: Cannot find module '../constants/theme' or its corresponding type declarations.
+src/screens/manager/ManagerZonesScreen.tsx(5,26): error TS2307: Cannot find module '../services/api' or its corresponding type declarations.
+src/screens/manager/ManagerZonesScreen.tsx(6,22): error TS2307: Cannot find module '../types' or its corresponding type declarations.
